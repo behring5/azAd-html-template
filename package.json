@@ -1,0 +1,19 @@
+{
+	"name": "azad-html-template",
+	"version": "1.0.0",
+	"private": true,
+	"description": "HTML5 ad template for image/video banner ads, ready to zip for an ad server",
+	"scripts": {
+		"build": "node scripts/build.js",
+		"zip": "node scripts/build.js --zip"
+	},
+	"devDependencies": {
+		"archiver": "^7.0.1",
+		"clean-css": "^5.3.3",
+		"sass": "^1.77.0",
+		"terser": "^5.31.0"
+	},
+	"overrides": {
+		"glob": "^13.0.6"
+	}
+}

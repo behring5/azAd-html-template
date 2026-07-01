@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+	<head>
+		<title>azAd HTML-Template</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+		<meta name="robots" content="noindex, nofollow" />
+		<link rel="stylesheet" href="./style.min.css" />
+	</head>
+
+	<body>
+		<div id="azAd"></div>
+
+		<script>
+			// ---------------------------------------------------------
+			// AD SETTINGS — edit these values only, no HTML/CSS needed
+			// ---------------------------------------------------------
+
+			var mediaType = 'image'; // 'image' or 'video'
+			var mediaSrc = ''; // path to your image or video file, e.g. './my-banner.jpg'
+
+			// define dimensions, leave both as 0 for a fullscreen/responsive size
+			var adWidth = 0;
+			var adHeight = 0;
+
+			var mediaVerticalAlign = 'center'; // 'center' (default), 'top' or 'bottom'
+			var backgroundColor = '#ffffff'; // background color - hexcode or rgba
+			var mediaBorder = false; // add a lightgrey border around the media (for non responsive ads) - 'true' or 'false'
+
+			// VIDEO SETTINGS
+			var videoLoop = false; // loop the video? - 'true' or 'false'
+			var videoProgressBar = true; // show a playback progress bar - 'true' or 'false'
+			var videoSoundButton = true; // show a button to let the user turn sound on/off - 'true' or 'false'
+			var videoAutoplay = true; // deactivate autoplay; normally not necessary
+
+			// VTR TRACKING - activated if at least one tracking pixel is inserted
+			var vtrPixels = {
+				q0: '', // videostart (0%)
+				q1: '', // 25%
+				q2: '', // 50%
+				q3: '', // 75%
+				complete: '', // 100%
+			};
+
+			// if the video loops, only during the first loop the vtr pixel are loaded
+			// set to 'true' to (re-)fire them on every loop instead
+			// be carefull, it could have huge impact on vtr stats
+			var vtrTrackEveryLoop = false;
+		</script>
+		<script src="./azAd-html.min.js"></script>
+	</body>
+</html>
