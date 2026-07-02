@@ -20,10 +20,8 @@ async function build() {
 
 	console.log('Build complete: ./dist');
 
-	if (process.argv.includes('--zip')) {
-		await zipDist();
-		console.log(`Zip created: ${path.relative(rootDir, zipPath)}`);
-	}
+	await zipDist();
+	console.log(`Zip created: ${path.relative(rootDir, zipPath)}`);
 }
 
 function zipDist() {

@@ -5,7 +5,7 @@
 	"description": "HTML5 ad template for image/video banner ads, ready to zip for an ad server",
 	"scripts": {
 		"build": "node scripts/build.js",
-		"zip": "node scripts/build.js --zip"
+		"zip": "node scripts/build.js"
 	},
 	"devDependencies": {
 		"archiver": "^7.0.1",

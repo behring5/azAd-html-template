@@ -1,8 +1,7 @@
 /*!
  * azAd HTML Template v1.0.0
  * https://github.com/behring5/azAd-html-template
- *
- * christoph@behring5.de
+ * Christoph Eckert <christoph@behring5.de>
  */
 
 /////////////////////////////
