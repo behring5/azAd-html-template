@@ -1,6 +1,6 @@
 {
 	"name": "azad-html-template",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"private": true,
 	"description": "HTML5 ad template for image/video banner ads, ready to zip for an ad server",
 	"scripts": {

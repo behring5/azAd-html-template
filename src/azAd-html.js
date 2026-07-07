@@ -1,5 +1,5 @@
 /*!
- * azAd HTML Template v1.0.0
+ * azAd HTML Template v1.0.1
  * https://github.com/behring5/azAd-html-template
  * Christoph Eckert <christoph@behring5.de>
  */
@@ -25,10 +25,8 @@
 	azAd.classList.toggle('bordered', !!mediaBorder);
 
 	if (adWidth && adHeight) {
-		[document.documentElement, document.body].forEach(function (el) {
-			el.style.width = adWidth + 'px';
-			el.style.height = adHeight + 'px';
-		});
+		azAd.style.width = adWidth + 'px';
+		azAd.style.height = adHeight + 'px';
 	}
 
 	var media = isVideo ? create('video', { id: 'video', class: 'azAd-media active', src: mediaSrc }) : create('img', { id: 'image', class: 'azAd-media active', src: mediaSrc, alt: '' });
